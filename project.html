@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Future Developers - Graduation Project</title>
+
+<link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+<nav>
+  <h3>Future Developers</h3>
+  <div>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+    <button onclick="toggleMode()">Mode</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Graduation Project</h1>
+  <p>Future Developers Platform</p>
+  <button class="btn">Start Learning</button>
+</section>
+
+<section id="about">
+  <h2>About The Project</h2>
+  <p>
+    This website is a graduation project for web development.
+    It includes courses, instructors and contact system.
+  </p>
+</section>
+
+<section id="courses">
+  <h2>Courses</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+      <h3>Web Development</h3>
+      <p>HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+      <h3>Programming Logic</h3>
+      <p>Problem Solving Skills</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+      <h3>Team Projects</h3>
+      <p>Work Collaboration</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="message" rows="5" placeholder="Message"></textarea>
+    <button class="btn">Send</button>
+  </form>
+</section>
+
+<footer>
+© 2026 Future Developers - Graduation Project
+</footer>
+
+<script src="main1.js"></script>
+
+</body>
+</html>
